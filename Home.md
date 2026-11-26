@@ -1,5 +1,7 @@
 # SPARDA
 
+[Lire le graphe et les verdicts](https://github.com/zakariagharzouli/sparda/wiki/Graphe-et-verdicts)
+
 Analyse statique locale des backends. SPARDA compile le comportement reconnu par ses analyseurs en un **Unified Behavior Graph** (UBG). Les commandes de preuve, de validation et de comparaison lisent ce graphe.
 
 ## Démarrer
